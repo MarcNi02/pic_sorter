@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pic_sorter", "pic_sorter.csproj", "{B202CCEA-D0F7-4D43-B639-86F5014A6909}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B202CCEA-D0F7-4D43-B639-86F5014A6909}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B202CCEA-D0F7-4D43-B639-86F5014A6909}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B202CCEA-D0F7-4D43-B639-86F5014A6909}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B202CCEA-D0F7-4D43-B639-86F5014A6909}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D909588A-59D0-4B4D-B813-F109F9D4E227}
+	EndGlobalSection
+EndGlobal
